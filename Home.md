@@ -13,6 +13,6 @@ The following documentation is intended for the customer to be able to integrate
 5. [Appendix](https://github.com/dotworkers/DotSuite/wiki/4.-Appendix)
    1. [Languages](https://github.com/dotworkers/DotSuite/wiki/4.1-Languages)
    2. [Devices](https://github.com/dotworkers/DotSuite/wiki/4.2-Devices)
-   3. [Devices](https://github.com/dotworkers/DotSuite/wiki/5.3-Transaction-type)
+   3. [Transaction type](https://github.com/dotworkers/DotSuite/wiki/5.3-Transaction-type)
    4. [Response status](https://github.com/dotworkers/DotSuite/wiki/4.3-Response-status)
    5. [Response codes](https://github.com/dotworkers/DotSuite/wiki/4.4-Response-codes)
